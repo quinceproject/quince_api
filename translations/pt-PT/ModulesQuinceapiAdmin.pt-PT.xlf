@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="pt-PT" datatype="plaintext" original="ModulesQuinceapiAdmin">
+    <body>
+      <trans-unit id="quince.api.name">
+        <source>Quince API</source>
+        <target>Quince API</target>
+      </trans-unit>
+      <trans-unit id="quince.api.desc">
+        <source>Admin API endpoints for data PrestaShop's native API does not expose. Today, merchandise returns with their line items. No settings screen: external systems only, over OAuth2.</source>
+        <target>Endpoints da Admin API para dados que a API nativa do PrestaShop não disponibiliza. Atualmente, devoluções de mercadoria com as respetivas linhas. Sem ecrã de definições: apenas para sistemas externos, através de OAuth2.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
